@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Bewusst ohne jede Berechtigung, vor allem ohne INTERNET: Getipptes verlässt das Handy nicht. -->
+    <!-- Nur um das Theme des gleich signierten Lumen Launchers zu lesen -->
+    <queries>
+        <package android:name="app.lumen.launcher" />
+        <!-- Mikrofon-Taste: vorhandene Sprach-Eingabemethoden finden -->
+        <intent>
+            <action android:name="android.view.InputMethod" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LumenKeyboard">
+
+        <!-- Einrichtung, Einstellungen, Testfeld, Lizenzen -->
+        <activity
+            android:name=".ui.SetupActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Die Tastatur; nur das System darf sich binden. -->
+        <service
+            android:name=".ime.LumenKeyboardService"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:permission="android.permission.BIND_INPUT_METHOD">
+            <intent-filter>
+                <action android:name="android.view.InputMethod" />
+            </intent-filter>
+            <meta-data
+                android:name="android.view.im"
+                android:resource="@xml/method" />
+        </service>
+    </application>
+</manifest>

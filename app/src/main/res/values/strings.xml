@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lumen Tastatur</string>
+    <string name="headline">Tastatur</string>
+    <string name="privacy">Ohne Internet-Berechtigung. Nichts, was du tippst, wird gespeichert.</string>
+    <string name="step_enable">Tastatur in Android aktivieren</string>
+    <string name="step_enabled">Aktiviert. Zu den Android-Einstellungen</string>
+    <string name="step_select">Lumen als Tastatur auswählen</string>
+    <string name="step_selected">Ausgewählt. Tastatur wechseln</string>
+    <string name="look">Farben</string>
+    <string name="key_height">Tastenhöhe</string>
+    <string name="haptics">Vibration beim Tippen</string>
+    <string name="on">An</string>
+    <string name="off">Aus</string>
+    <string name="more_fields">Weitere Felder</string>
+    <string name="try_out">Ausprobieren</string>
+    <string name="test_text">Schreib etwas</string>
+    <string name="test_email">E-Mail-Feld</string>
+    <string name="test_number">Zahlenfeld</string>
+    <string name="test_password">Passwortfeld (ohne Vorschau)</string>
+    <string name="licenses">Lizenzen</string>
+    <string name="back">Zurück</string>
+    <string name="suggestions">Wortvorschläge</string>
+    <string name="autocorrect">Autokorrektur (Löschen nimmt sie zurück)</string>
+    <string name="adapt_touch">Trefferflächen anpassen</string>
+    <string name="english">Englische Wörter zusätzlich</string>
+    <string name="long_press">Langes Drücken</string>
+    <string name="bottom_gap">Abstand unten</string>
+    <string name="seasons">Saison</string>
+    <string name="theme_launcher">Wie im Launcher</string>
+    <string name="theme_launcher_hint">Übernimmt das Theme deines Lumen Launchers</string>
+    <string name="theme_launcher_missing">Dein Lumen Launcher fehlt oder ist noch zu alt. Bis dahin gilt deine eigene Wahl.</string>
+    <string name="theme_launcher_untrusted">Der installierte Launcher ist anders signiert und wird nicht gelesen.</string>
+</resources>
